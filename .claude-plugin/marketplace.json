@@ -1,0 +1,15 @@
+{
+  "name": "roger-emerson-design-forge",
+  "description": "UI development workflow: reference → story → component → page",
+  "owner": {
+    "name": "Roger Emerson"
+  },
+  "plugins": [
+    {
+      "name": "design-forge",
+      "version": "1.0.0",
+      "description": "Streamline UI development from 21st.dev reference browsing through Storybook stories to production components",
+      "source": "./"
+    }
+  ]
+}

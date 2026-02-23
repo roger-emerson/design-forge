@@ -1,0 +1,23 @@
+{
+  "name": "design-forge",
+  "version": "1.0.0",
+  "description": "Streamline UI development from 21st.dev reference browsing through Storybook stories to production components",
+  "author": {
+    "name": "Roger Emerson",
+    "email": "roger@nupraxus.dev"
+  },
+  "homepage": "https://github.com/roger-emerson/design-forge",
+  "repository": "https://github.com/roger-emerson/design-forge",
+  "keywords": [
+    "design-system",
+    "storybook",
+    "components",
+    "21st-dev",
+    "ui-development",
+    "react",
+    "tailwind",
+    "accessibility",
+    "csf3"
+  ],
+  "license": "MIT"
+}
